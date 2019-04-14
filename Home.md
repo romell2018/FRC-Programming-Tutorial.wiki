@@ -7,3 +7,5 @@ http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027505-visual-studio-code
 http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1020443-wpilib-commands-in-vscode
 ## Creating a robot program
 http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1027506-creating-a-robot-program
+## 3rd Party Libraries
+http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/1035723-3rd-party-libraries
