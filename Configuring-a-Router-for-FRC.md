@@ -1,8 +1,9 @@
-* Follow these instructions if my instructions aren't sufficient https://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radio-for-home-use
+* Follow these instructions
+https://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radio-for-home-use
 
 * Connect the router to power, but not to the robot
 
-* Download and open the FRC Radio Configuration Utility from this link from about a quarter way down this link: 
+* Download and open the FRC Radio Configuration Utility from this link: 
 https://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radio-for-home-use 
 
 * Connect the robot to your computer using an ethernet cable
