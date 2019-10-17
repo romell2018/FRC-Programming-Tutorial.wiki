@@ -10,8 +10,6 @@ https://wpilib.screenstepslive.com/s/4485/m/13503/l/144986-programming-your-radi
 * Select OpenMesh in the radio drop down and click load firmware to download the most recent firmware
 Put our team number (4065) in the team number box
 
-* Mash the reset button with a pencil or a pin on the bottom of the router
-
 * Click "Configure"
 
 * Power cycle the router (take the power cord out for a few seconds then plug it back in)
