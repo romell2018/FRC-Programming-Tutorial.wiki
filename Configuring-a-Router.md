@@ -15,3 +15,5 @@ Put our team number (4065) in the team number box
 
 * Power cycle the router (take the power cord out for a few seconds then plug it back in)
 It should be completed after this but make sure to follow any prompts from the utility
+
+https://cdn.discordapp.com/attachments/578300758227943435/578344548884021259/b23f2b0c-053e-43cc-b7b0-dcd259993955.png
